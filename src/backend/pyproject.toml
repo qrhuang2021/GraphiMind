@@ -1,0 +1,24 @@
+[project]
+name = "graphimind-backend"
+version = "0.1.0"
+description = "GraphiMind MVP backend"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.110",
+    "httpx[socks]>=0.27",
+    "pydantic>=2.0",
+    "sqlalchemy>=2.0",
+    "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools]
+packages = ["graphimind"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

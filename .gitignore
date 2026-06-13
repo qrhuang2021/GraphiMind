@@ -1,0 +1,32 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Local/private workspace material
+AGENTS.md
+references/
+data/
+.vscode/
+docs/refactor-plan.html
+docs/technical-decisions.html
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# JavaScript
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+src/frontend/dist/
+src/frontend/node_modules/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
